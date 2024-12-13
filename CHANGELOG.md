@@ -1,4 +1,5 @@
 # Unreleased
+* Update `egui` to `0.29.1`
 
 # 0.15.0 - 2024-07-08
 * Update `egui` to `0.28.0`
