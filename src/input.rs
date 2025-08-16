@@ -107,6 +107,19 @@ pub fn egui_key_from_mq_key(key: mq::KeyCode) -> Option<egui::Key> {
         mq::KeyCode::Equal => egui::Key::Equals,
         mq::KeyCode::Semicolon => egui::Key::Semicolon,
 
+        mq::KeyCode::F1 => egui::Key::F1,
+        mq::KeyCode::F2 => egui::Key::F2,
+        mq::KeyCode::F3 => egui::Key::F3,
+        mq::KeyCode::F4 => egui::Key::F4,
+        mq::KeyCode::F5 => egui::Key::F5,
+        mq::KeyCode::F6 => egui::Key::F6,
+        mq::KeyCode::F7 => egui::Key::F7,
+        mq::KeyCode::F8 => egui::Key::F8,
+        mq::KeyCode::F9 => egui::Key::F9,
+        mq::KeyCode::F10 => egui::Key::F10,
+        mq::KeyCode::F11 => egui::Key::F11,
+        mq::KeyCode::F12 => egui::Key::F12,
+
         _other => {
             // mq::trace!("egui-miniquad: Unhandled key: {:?}", _other);
             return None;
